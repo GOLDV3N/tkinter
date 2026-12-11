@@ -19,7 +19,7 @@ for i in range(4):
         label =Label(
             master= frame,
             text=nums[i][j],
-            bg="#eaedef"
+            bg="#da75d6"
         )
         label.pack(padx=3,pady=3)
 root.mainloop()
